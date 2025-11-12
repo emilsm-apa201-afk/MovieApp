@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "nR+VYu0tpJU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\MovieApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Silent Telecomp\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

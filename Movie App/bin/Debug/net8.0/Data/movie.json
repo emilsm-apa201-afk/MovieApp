@@ -1,0 +1,14 @@
+[
+  {
+    "Genre": 4,
+    "Watched": false,
+    "Title": "Interstellar",
+    "Year": 2014
+  },
+  {
+    "Genre": 2,
+    "Watched": false,
+    "Title": "Fight Club",
+    "Year": 1999
+  }
+]

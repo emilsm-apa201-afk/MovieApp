@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|c:\\users\\silent telecomp\\source\\repos\\movie app\\movie app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|solutionrelative:movie app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|c:\\users\\silent telecomp\\source\\repos\\movie app\\movie app\\data\\movies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|solutionrelative:movie app\\data\\movies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|c:\\users\\silent telecomp\\source\\repos\\movie app\\movie app\\services\\moviemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|solutionrelative:movie app\\services\\moviemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|c:\\users\\silent telecomp\\source\\repos\\movie app\\movie app\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|solutionrelative:movie app\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|c:\\users\\silent telecomp\\source\\repos\\movie app\\movie app\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|solutionrelative:movie app\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|c:\\users\\silent telecomp\\source\\repos\\movie app\\movie app\\interfaces\\iplayable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|solutionrelative:movie app\\interfaces\\iplayable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|c:\\users\\silent telecomp\\source\\repos\\movie app\\movie app\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA9FE2CF-F3EA-4609-AA63-83DD5915E396}|Movie App\\MovieApp.csproj|solutionrelative:movie app\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "movies.json",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Data\\movies.json",
+              "RelativeDocumentMoniker": "Movie App\\Data\\movies.json",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Data\\movies.json",
+              "RelativeToolTip": "Movie App\\Data\\movies.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T21:20:48.299Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Movie App\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Models\\Movie.cs",
+              "RelativeToolTip": "Movie App\\Models\\Movie.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:01:44.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "Movie App\\Models\\Genre.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Models\\Genre.cs",
+              "RelativeToolTip": "Movie App\\Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:02:05.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPlayable.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Interfaces\\IPlayable.cs",
+              "RelativeDocumentMoniker": "Movie App\\Interfaces\\IPlayable.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Interfaces\\IPlayable.cs",
+              "RelativeToolTip": "Movie App\\Interfaces\\IPlayable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:03:30.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieManager.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Services\\MovieManager.cs",
+              "RelativeDocumentMoniker": "Movie App\\Services\\MovieManager.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Services\\MovieManager.cs",
+              "RelativeToolTip": "Movie App\\Services\\MovieManager.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwEEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:05:49.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Media.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Models\\Media.cs",
+              "RelativeDocumentMoniker": "Movie App\\Models\\Media.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Models\\Media.cs",
+              "RelativeToolTip": "Movie App\\Models\\Media.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:01:27.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Program.cs",
+              "RelativeDocumentMoniker": "Movie App\\Program.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\source\\repos\\Movie App\\Movie App\\Program.cs*",
+              "RelativeToolTip": "Movie App\\Program.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:49:05.979Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
